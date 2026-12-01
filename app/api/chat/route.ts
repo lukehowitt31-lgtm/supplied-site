@@ -172,11 +172,15 @@ export async function POST(request: Request) {
       headers: {
         "Content-Type": "application/json",
         "x-api-key": ANTHROPIC_API_KEY,
-        "anthropic-version": "2023-06-01",
+        "anthropic-version": "2026-10-21",
       },
       body: JSON.stringify({
-        model: "claude-sonnet-4-5-20250929",
+        model: "claude-sonnet-5-5",
         max_tokens: 1024,
+        // No tools on this route. between_tools skips up-front thinking so the
+        // reply stays inside max_tokens. Adaptive thinking is the model default.
+        thinking: { type: "between_tools" },
+        output_config: { effort: "medium" },
         system: systemPrompt,
         messages: formattedMessages,
       }),
