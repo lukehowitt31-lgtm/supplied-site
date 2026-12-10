@@ -210,6 +210,38 @@ export const fallbackPartnershipsPageContent: PartnershipsPageContent = {
           "Custom AI Tools",
         ],
       },
+      {
+        id: "goldsend",
+        name: "Goldsend",
+        logo: "/images/logos/goldsend.webp",
+        category: "Email Marketing & Retention",
+        website: "https://goldsend.co.uk/",
+        image: "/images/partners/goldsend.webp",
+        description:
+          "Goldsend is a UK Klaviyo email marketing and retention agency helping £1m+ ecommerce brands turn first-time buyers into loyal repeat customers. Founded by Clara Toombs — drawing on 17 years of senior CRM leadership across brands including Expedia Group, Monsoon Accessorize, and MoneySuperMarket — the team delivers CRM audits, lifecycle flow builds, and ongoing multichannel optimisation across email, SMS, WhatsApp, and push.",
+        highlights: [
+          "Klaviyo & Customer.io",
+          "17 Years CRM Experience",
+          "Multichannel Retention",
+          "CRM Audits & Lifecycle Builds",
+        ],
+      },
+      {
+        id: "vybd",
+        name: "Vybd",
+        logo: "/images/logos/vybd.webp",
+        category: "US Market Expansion",
+        website: "https://www.vybd.ai/",
+        image: "/images/partners/vybd.webp",
+        description:
+          "Vybd gives international consumer brands the team, technology, and on-the-ground infrastructure to launch and scale in the United States through a single partner. Combining AI-powered operational workflows with experienced US operators, they handle market research, FDA and label compliance, freight, customs, warehousing, and marketplace management across Amazon, Walmart, and Shopify — removing the complexity of juggling multiple US vendors.",
+        highlights: [
+          "End-to-End US Market Entry",
+          "Compliance, Freight & Warehousing",
+          "Amazon, Walmart & Shopify",
+          "AI-Powered Operations",
+        ],
+      },
     ],
   },
   ctaSection: {
