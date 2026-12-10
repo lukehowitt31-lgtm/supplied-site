@@ -147,6 +147,22 @@ export const fallbackPartnershipsPageContent: PartnershipsPageContent = {
       "Agencies, platforms, and consultants who trust Supplied to look after their clients' packaging.",
     partners: [
       {
+        id: "stord",
+        name: "Stord",
+        logo: "/images/logos/stord.svg",
+        category: "UK & US 3PL Fulfilment",
+        website: "https://www.stord.com/",
+        image: "/images/partners/stord.webp",
+        description:
+          "Stord is a technology-led 3PL partner powering UK and US omnichannel fulfilment for high-growth consumer brands, with dedicated UK operations backed by a transatlantic network across North America and Europe. Built around their proprietary Stord One OMS and WMS software, their systems deliver real-time inventory visibility, intelligent multi-node order routing, dynamic parcel optimisation, and 99.9% order accuracy — combining enterprise-grade logistics technology with seamless UK and US fulfilment execution.",
+        highlights: [
+          "UK & US 3PL Network",
+          "Proprietary OMS & WMS",
+          "99.9% Order Accuracy",
+          "Dynamic Parcel Optimisation",
+        ],
+      },
+      {
         id: "ifglobal",
         name: "IFGlobal",
         logo: "/images/logos/ifglobal.webp",
@@ -240,6 +256,22 @@ export const fallbackPartnershipsPageContent: PartnershipsPageContent = {
           "Compliance, Freight & Warehousing",
           "Amazon, Walmart & Shopify",
           "AI-Powered Operations",
+        ],
+      },
+      {
+        id: "shipbob",
+        name: "ShipBob",
+        logo: "/images/logos/shipbob.svg",
+        category: "Global Ecommerce Fulfilment",
+        website: "https://www.shipbob.com/",
+        image: "/images/partners/shipbob.webp",
+        description:
+          "ShipBob is a global ecommerce fulfilment partner operating 50+ fulfilment centres across the UK, US, EU, Canada, and Australia — including UK hubs in Manchester, Birmingham, and Wellesbourne — having fulfilled over 300M+ orders with 99.97% order accuracy. Combining a proprietary cloud WMS, real-time inventory distribution, customised unboxing, and DDP shipping to 250+ destinations, ShipBob gives scaling DTC and omnichannel brands one connected platform to fulfil locally and expand globally.",
+        highlights: [
+          "50+ Global Fulfilment Centres",
+          "UK, US, EU, CA & AU",
+          "99.97% Order Accuracy",
+          "Proprietary WMS & DDP",
         ],
       },
     ],

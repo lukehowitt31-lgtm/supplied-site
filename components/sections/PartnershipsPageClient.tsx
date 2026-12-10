@@ -399,7 +399,7 @@ export function PartnershipsPageClient({ content }: PartnershipsPageClientProps)
 
           <Reveal>
             <div className="rounded-2xl overflow-hidden border border-white/5 bg-white/[0.02]">
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-white/5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/5">
                 {content.partnersSection.partners.map((p) => (
                   <PartnerCard
                     key={p.id}
