@@ -274,6 +274,22 @@ export const fallbackPartnershipsPageContent: PartnershipsPageContent = {
           "Proprietary WMS & DDP",
         ],
       },
+      {
+        id: "ideasfest",
+        name: "Ideas Fest",
+        logo: "/images/logos/ideasfest.webp",
+        category: "Business Festival & Community",
+        website: "https://ideasfest.uk/",
+        image: "/images/partners/ideasfest.webp",
+        description:
+          "Often described as “Glastonbury for business”, Ideas Fest brings together 6,000+ founders, entrepreneurs, and business leaders for two days in the Hertfordshire countryside at Champneys, Tring. Built around big tops, fire pits, curated introductions, and seven dedicated zones — plus year-round connection through The Ideas Community — it creates genuine relationships between ambitious brands, investors, and operators across 27+ sectors.",
+        highlights: [
+          "6,000+ Founders & Leaders",
+          "Champneys, Hertfordshire",
+          "7 Dedicated Business Zones",
+          "The Ideas Community",
+        ],
+      },
     ],
   },
   ctaSection: {
